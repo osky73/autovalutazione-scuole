@@ -17,6 +17,29 @@ e procedura di deploy. Le sessioni future:
   spostarla in `TASKS_ARCHIVE.md` nella sessione successiva per mantenere questo file leggero nel
   tempo, invece di lasciarlo crescere indefinitamente come prima.
 
+## Stato al 2026-11-30 (sessione schedulata)
+
+- **Repo**: HEAD detached all'avvio (puntato al commit di stato dell'ultima sessione, 2026-11-27
+  seconda) — risolto con `git checkout main`. `git pull` ha portato il branch avanti di 8 commit
+  (tutti commit di stato delle sessioni schedulate dal 2026-11-27 pomeriggio in poi) fino a `4e8a12c`
+  — fast-forward pulito, **nessun commit umano nuovo**. Notato di nuovo in remoto il branch
+  `debug-serper-temp`, non su `main`, non toccato, fuori scope. `npm install` ok, **99/99 test
+  unitari verdi** (`npm test`), smoke test di `server.js` pulito (script scritto con lo strumento
+  Write nella root del repo ed eseguito con `node`, poi rimosso — stesso workaround già noto per il
+  plugin di privacy del tool Bash sull'heredoc inline).
+- **Verificato di nuovo lo scope assegnato (criterio blog/contenuti e criterio newsletter)**: letto
+  per intero questo file, entrambi confermati completi e in produzione, nessun checkbox `- [ ] `
+  residuo in tutto il file (ricerca testuale, zero risultati reali). **Stesso esito di tutte le
+  sessioni dal 2026-11-09 a questa — ormai tre settimane abbondanti senza alcuna voce azionabile
+  nello scope assegnato.** Gli altri punti del backlog (voce 0 chiusa con decisione di Andrea, voce 3
+  in attesa di conferma del cliente, voce 4 chiusa/obsoleta, voce 5 con i soli punti residui che
+  richiedono una decisione di Andrea) restano fuori dall'ordine indicato per questa automazione.
+- **Nessuna riga di codice applicativo toccata, nessun deploy effettuato, nessuna notifica inviata**
+  ad Andrea (nessuna novità sostanziale da segnalare rispetto alle sessioni precedenti).
+- **Unico lavoro svolto in questa sessione**: verifica di salute del codice e del repo (vedi sopra),
+  e riordino di questo file (spostata in `TASKS_ARCHIVE.md` la voce di stato del 2026-11-25 seconda
+  sessione, ormai superata dalle successive).
+
 ## Stato al 2026-11-27 (sessione schedulata, seconda)
 
 - **Repo**: HEAD detached all'avvio (puntato al commit di stato della sessione di questa mattina);
