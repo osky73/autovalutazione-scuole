@@ -26,24 +26,24 @@ e procedura di deploy. Le sessioni future:
   2-3 voci di stato "Stato al ..." in questo file, spostarle tutte tranne la più recente, per non
   far ripresentare lo stesso problema.
 
-## Stato al 2026-12-01 (sessione schedulata)
+## Stato al 2026-12-01 (sessione schedulata, seconda)
 
-- **Repo**: già su `main` all'avvio, nessun commit nuovo da scaricare (`git pull` → già aggiornato).
-  Notato di nuovo in remoto il branch `debug-serper-temp`, non su `main`, non toccato, fuori scope.
-  `npm install` ok, **99/99 test unitari verdi** (`npm test`), smoke test di `server.js` pulito
+- **Seconda esecuzione dello stesso trigger schedulato nella stessa giornata** (vedi voce
+  precedente, stessa data): repo già su `main`, un commit nuovo scaricato con `git pull`
+  (`a859fdf..5d935c4`, lo sfoltimento di TASKS.md fatto dalla sessione precedente di oggi) —
+  nessun conflitto, nessuna sessione concorrente in corso in questo momento (`git fetch` +
+  confronto HEAD remoto prima di scrivere questa nota).
+- `npm install` ok, **99/99 test unitari verdi** (`npm test`), smoke test di `server.js` pulito
   (script scritto con lo strumento Write nella root del repo ed eseguito con `node`, poi rimosso).
-- **Verificato di nuovo lo scope assegnato (criterio blog/contenuti e criterio newsletter)**: letto
-  per intero questo file, entrambi confermati completi e in produzione, nessun checkbox `- [ ] `
-  residuo in tutto il file (ricerca testuale, zero risultati reali). **Stesso esito di tutte le
-  sessioni dal 2026-11-09 a questa — ormai oltre tre settimane senza alcuna voce azionabile nello
-  scope assegnato.** Gli altri punti del backlog (voce 0 chiusa con decisione di Andrea, voce 3 in
-  attesa di conferma del cliente, voce 4 chiusa/obsoleta, voce 5 con i soli punti residui che
-  richiedono una decisione di Andrea) restano fuori dall'ordine indicato per questa automazione.
+- **Riverificato lo scope assegnato (criterio blog/contenuti e criterio newsletter)**: letto di
+  nuovo per intero questo file, entrambi confermati completi e in produzione, nessun checkbox
+  `- [ ] ` residuo in tutto il file. **Stesso esito di tutte le sessioni dal 2026-11-09 a questa —
+  ormai oltre tre settimane senza alcuna voce azionabile nello scope assegnato.** Gli altri punti
+  del backlog (voce 0 chiusa con decisione di Andrea, voce 3 in attesa di conferma del cliente,
+  voce 4 chiusa/obsoleta, voce 5 con i soli punti residui che richiedono una decisione di Andrea)
+  restano fuori dall'ordine indicato per questa automazione.
 - **Nessuna riga di codice applicativo toccata, nessun deploy effettuato, nessuna notifica inviata**
-  ad Andrea (nessuna novità sostanziale da segnalare).
-- **Unico lavoro svolto in questa sessione**: verifica di salute del codice e del repo (vedi sopra),
-  e sfoltimento di questo file — spostate in `TASKS_ARCHIVE.md` entrambe le voci di stato del
-  2026-11-30, mantenendo in questo file solo questa.
+  ad Andrea (nessuna novità sostanziale da segnalare rispetto alla sessione precedente di oggi).
 
 ## ⚠️ SITO BLOCCATO AI MOTORI DI RICERCA (dal 2026-10-04, richiesta di Andrea) — RICORDARE ALL'UTENTE
 
